@@ -24,7 +24,6 @@ assets/
 | What | Where | Current value |
 |---|---|---|
 | **CV** | `assets/files/cv.pdf` | not present — the sidebar CV link 404s until you add it |
-| **Advisor** | `index.html` Introduction | says you are advised by Prof. Yi Cai — *inferred from the paper's author list; correct it if wrong* |
 | **Chinese name** | `index.html` `.profile__name`, `main.js` `META.zh.title` | left as `Kenfeng Huang` |
 
 Emails (`kenfenghuang@gmail.com`, `202330370891@mail.scut.edu.cn`) and the portrait are
