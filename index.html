@@ -119,12 +119,6 @@
             <path d="M12 3.2 1.8 8.9 12 14.6l10.2-5.7L12 3.2Z"/><path d="M5.6 11.4v4.3c0 1.9 2.9 3.4 6.4 3.4s6.4-1.5 6.4-3.4v-4.3"/>
           </svg><span>Scholar</span>
         </a>
-        <a href="https://arxiv.org/abs/2606.04691" title="arXiv">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M5 4.5h9.5L20 10v9.5a1.6 1.6 0 0 1-1.6 1.6H5a1.6 1.6 0 0 1-1.6-1.6V6.1A1.6 1.6 0 0 1 5 4.5Z"/>
-            <path d="M14 4.5V10h5.6"/><path d="M8.2 13.4h6.2M8.2 16.6h4.2"/>
-          </svg><span>arXiv</span>
-        </a>
         <!-- Add assets/files/cv.pdf to activate this link. -->
         <a href="assets/files/cv.pdf" title="Curriculum vitae">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -144,17 +138,32 @@
         <span data-lang="en">Introduction</span><span data-lang="zh">简介</span>
       </h2>
 
-      <div data-lang="en">
+      <div class="intro" data-lang="en">
         <p>
           I am a final-year undergraduate in the
-          <a href="https://www2.scut.edu.cn/sse/" target="_blank" rel="noopener">School of Software Engineering</a>,
-          South China University of Technology, advised by Prof.&nbsp;Yi&nbsp;Cai.
+          <a href="https://www2.scut.edu.cn/sse/" target="_blank" rel="noopener">School of Software Engineering</a>
+          at South China University of Technology, advised by Prof.&nbsp;Yi&nbsp;Cai. My work sits between
+          <strong>LLM agents</strong> and <strong>natural language processing</strong>.
         </p>
         <p>
-          I work on <strong>LLM agents</strong> and <strong>natural language processing</strong>. What I care
-          about is making a language model <em>reliable</em> rather than merely fluent: grounding its
-          intermediate steps in evidence, and keeping the cost of coordination proportionate to how hard the
-          problem actually is.
+          Broadly, I am interested in what it takes for a language model to be <em>reliable</em> rather than
+          merely fluent. A confident, well-formed answer is easy to obtain; a system whose intermediate
+          reasoning is actually grounded in evidence — and that knows when it should decline to commit — is
+          much harder. I find the second kind far more interesting, and I think the gap between them is where
+          most of the remaining work is.
+        </p>
+        <p>
+          I care about the price of that reliability too. A lot of recent work buys accuracy by adding agents,
+          rounds of debate, or longer chains of thought, and reports the gain without reporting the bill. I
+          would rather the computation a system spends scale with how hard the instance actually is: cheap
+          paths for easy inputs, and deliberation reserved for genuine disagreement. Efficiency, on this view,
+          is not a separate engineering concern bolted on at the end — it is part of what makes a design
+          defensible.
+        </p>
+        <p>
+          These questions show up sharply in structured prediction, which is where most of my work has been so
+          far: the output has to be correct in form as well as in content, so vague reasoning has nowhere to
+          hide.
         </p>
         <ul class="topics">
           <li><b>LLM agents</b> — multi-agent coordination, debate and self-verification, planning and tool use</li>
@@ -162,19 +171,31 @@
           <li><b>NLP</b> — information extraction, zero-shot and low-resource transfer, robust evaluation</li>
         </ul>
         <p class="muted">
-          I am looking for <strong>Ph.D. / M.Phil. positions</strong> in NLP and agentic systems.
-          Feel free to get in touch.
+          I am looking for <strong>Ph.D. / M.Phil. positions</strong> in NLP and agentic systems, and I am
+          always glad to talk about any of the above — feel free to get in touch.
         </p>
       </div>
 
-      <div data-lang="zh">
+      <div class="intro" data-lang="zh">
         <p>
           我是<a href="https://www2.scut.edu.cn/sse/" target="_blank" rel="noopener">华南理工大学软件学院</a>
-          软件工程专业大四本科生（2023 级），导师为蔡毅（Yi&nbsp;Cai）教授。
+          软件工程专业大四本科生（2023 级），导师为蔡毅（Yi&nbsp;Cai）教授，研究方向介于
+          <strong>大模型智能体</strong> 与 <strong>自然语言处理</strong> 之间。
         </p>
         <p>
-          我的研究方向是 <strong>大模型智能体</strong> 与 <strong>自然语言处理</strong>。我关心的是如何让语言模型
-          <em>可靠</em>而不只是流畅：让中间推理有证据支撑，并让协作开销与问题本身的难度相匹配。
+          我关心的核心问题是：要让语言模型<em>可靠</em>而不只是流畅，究竟需要什么。让模型给出一个自信、
+          格式规整的答案并不难；难的是让它的中间推理真正有证据支撑，并且在证据不足时知道“不下结论”。
+          后者要有意思得多，我也认为剩下的大部分工作都在这两者之间的差距里。
+        </p>
+        <p>
+          我同样在意可靠性的代价。近来不少工作通过增加智能体数量、辩论轮数或更长的思维链来换取准确率，
+          却只报告收益、不报告开销。我更希望系统投入的计算量与问题本身的难度相匹配 ——
+          简单输入走低成本路径，只有在出现真正的分歧时才展开深入推敲。
+          在这个视角下，效率并不是最后才补上的工程细节，而是一个设计是否站得住脚的一部分。
+        </p>
+        <p>
+          这些问题在结构化预测任务中体现得尤其明显，这也是我目前工作的主要场景：
+          输出不仅内容要正确、形式也必须正确，含糊的推理无处遁形。
         </p>
         <ul class="topics">
           <li><b>大模型智能体</b> —— 多智能体协作、辩论与自我校验、规划与工具调用</li>
@@ -182,7 +203,8 @@
           <li><b>自然语言处理</b> —— 信息抽取、零样本与低资源迁移、稳健评测</li>
         </ul>
         <p class="muted">
-          目前在寻找 NLP 与智能体方向的 <strong>博士 / 研究型硕士</strong> 机会，欢迎联系。
+          目前在寻找 NLP 与智能体方向的 <strong>博士 / 研究型硕士</strong> 机会，
+          也随时欢迎就以上话题交流，请随时联系我。
         </p>
       </div>
     </section>

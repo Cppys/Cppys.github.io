@@ -226,9 +226,13 @@ img { max-width: 100%; height: auto; display: block; }
   line-height: 1;
 }
 
+/* The introduction runs long, so it is set a step smaller than the rest. */
+.intro { font-size: .935rem; line-height: 1.78; }
+.intro p { margin-bottom: .85em; }
+
 /* Research-topic list inside the introduction */
 .topics { margin: 0 0 1em; padding-left: 1.15rem; }
-.topics li { margin-bottom: .3rem; font-size: .95rem; }
+.topics li { margin-bottom: .3rem; font-size: .935rem; }
 .topics li::marker { color: var(--muted); }
 
 /* ── Education / experience rows ────────────────────────────────────── */
