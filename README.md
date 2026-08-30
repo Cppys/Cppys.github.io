@@ -14,8 +14,7 @@ assets/
   img/
     avatar.jpg           portrait (640×640)
     smade-ie.png         SMADE-IE pipeline figure, from pipeline-1.pdf
-    scut-mark-light.png  SCUT emblem, dark ink — used in light theme
-    scut-mark-dark.png   SCUT emblem, pale ink — used in dark theme
+    scut.png             SCUT emblem (official colours, transparent background)
     favicon.svg
   files/cv.pdf           ← add your CV here to activate the sidebar link
 ```
@@ -26,7 +25,6 @@ assets/
 |---|---|---|
 | **Google Scholar** | `index.html` sidebar | `?user=YOUR_ID` — the link is dead until you fill this in |
 | **CV** | `assets/files/cv.pdf` | not present — the sidebar CV link 404s until you add it |
-| **Code link** | `index.html`, publication block | points at your GitHub profile, not the paper's repo |
 | **Advisor** | `index.html` Introduction | says you are advised by Prof. Yi Cai — *inferred from the paper's author list; correct it if wrong* |
 | **Chinese name** | `index.html` `.profile__name`, `main.js` `META.zh.title` | left as `Kenfeng Huang` |
 
@@ -50,14 +48,13 @@ Local preview: `python -m http.server 8000` (the BibTeX clipboard copy only work
 
 ## Editing
 
-**Add a publication.** Copy the whole `<article class="paper"> … </article>` block, change
-the text, and give the new `<pre class="bibtex">` an `id` matching its button's
-`data-bibtex` value (`data-bibtex="foo"` ↔ `id="bib-foo"`). The pipeline figure goes in the
-`<figure class="paper__figure">` at the bottom of the block — full width, with a caption.
+**Add a publication.** Copy the whole `<li>` inside `<ol class="pubs">`. Entries are plain
+citations — authors, quoted title linking to the paper, venue, an optional `.chip` for a
+ranking tag, and a bracketed source link. The teaser goes in the `<figure>` at the bottom of
+the `<li>` and is optional; drop it for papers without one.
 
-**Add an education / work row.** Copy the `<li>` in `.cv`. For another institution, save a
-128×128 transparent emblem as `name-light.png` (dark ink) *and* `name-dark.png` (pale ink)
-in `assets/img/` — `main.js` swaps between them when the theme changes.
+**Add an education / work row.** Copy the `<li>` in `.cv`, and drop a transparent-background
+emblem into `assets/img/`.
 
 **Add a section.** `index.html` has ready-made **Honors & Awards** and **Academic Service**
 blocks commented out near the end of `<main>`. Delete the comment markers, fill them in,
@@ -77,7 +74,7 @@ choice is stored in `localStorage` and defaults to the browser's language.
 - `prefers-reduced-motion` disables the scroll animations, and a `<noscript>` rule makes the
   page fully visible with JavaScript turned off.
 - There is a print stylesheet, so <kbd>Ctrl</kbd>+<kbd>P</kbd> gives a clean CV-style page.
+- `publications.bib` holds the BibTeX if you ever want to link or paste it.
 - No web fonts are loaded, so the page renders instantly on networks where Google Fonts is
   slow or blocked.
-- The SCUT emblem is recoloured from the university's official logo and is used here as a
-  student affiliation mark.
+- The SCUT emblem is the university's own logo, used here as a student affiliation mark.

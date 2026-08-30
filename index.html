@@ -197,7 +197,7 @@
         <li>
           <span class="cv__date">2023.09 – 2027.06</span>
           <span class="cv__main">
-            <img class="cv__mark" src="assets/img/scut-mark-light.png" alt="" width="128" height="128">
+            <img class="cv__mark" src="assets/img/scut.png" alt="" width="160" height="160">
             <span>
               <b data-lang="en">South China University of Technology</b><b data-lang="zh">华南理工大学</b>
               <span class="cv__dept" data-lang="en">School of Software Engineering</span>
@@ -213,8 +213,7 @@
 
       <!--
         Add a row by copying the <li> above. For another institution, drop a
-        128×128 transparent emblem into assets/img/ and point cv__mark at it —
-        main.js swaps a *-light.png for *-dark.png automatically in dark mode.
+        transparent-background emblem into assets/img/ and point cv__mark at it.
       -->
     </section>
 
@@ -224,66 +223,44 @@
         <span data-lang="en">Publications</span><span data-lang="zh">论文</span>
       </h2>
 
-      <article class="paper">
-        <div class="paper__head">
-          <span class="paper__venue">EMNLP 2026</span>
-          <div>
-            <h3 class="paper__title">
-              <a href="https://arxiv.org/abs/2606.04691" target="_blank" rel="noopener">
-                SMADE-IE: Sparse Multi-Agent Framework with Evidence-Driven Debate for
-                Zero-Shot Information Extraction
-              </a>
-            </h3>
-            <p class="paper__authors">
-              <b class="me">Kenfeng Huang</b>, Yi Cai, Xin Wu, Zikun Deng, Li Yuan
-            </p>
-            <p class="paper__meta">
-              <span data-lang="en">Conference on Empirical Methods in Natural Language Processing,
-                Main Conference, 2026</span>
-              <span data-lang="zh">EMNLP 2026 主会</span>
-            </p>
+      <ol class="pubs">
+        <li>
+          <p class="pub__cite">
+            <b class="me">Kenfeng Huang</b>, Yi Cai, Xin Wu, Zikun Deng, Li Yuan.
+            “<a href="https://arxiv.org/abs/2606.04691" target="_blank" rel="noopener">SMADE-IE:
+            Sparse Multi-Agent Framework with Evidence-Driven Debate for Zero-Shot Information
+            Extraction</a>.”
+            <span data-lang="en">Proceedings of the 2026 Conference on Empirical Methods in Natural
+              Language Processing (<b>EMNLP 2026</b>), Main Conference.</span>
+            <span data-lang="zh"><b>EMNLP 2026</b> 主会（Conference on Empirical Methods in Natural
+              Language Processing）。</span>
+            <span class="chip">CCF B</span>
+            <a class="pub__src" href="https://arxiv.org/abs/2606.04691" target="_blank" rel="noopener"
+               >[arXiv]</a>
+          </p>
 
-            <p class="paper__links">
-              <a href="https://arxiv.org/abs/2606.04691" target="_blank" rel="noopener">arXiv</a>
-              <a href="https://arxiv.org/pdf/2606.04691" target="_blank" rel="noopener">PDF</a>
-              <!-- Point this at the repo once the code is public. -->
-              <a href="https://github.com/Cppys" target="_blank" rel="noopener">Code</a>
-              <button type="button" data-bibtex="smade-ie">BibTeX</button>
-            </p>
-          </div>
-        </div>
-
-        <pre class="bibtex" id="bib-smade-ie" hidden><code>@inproceedings{huang2026smadeie,
-  title     = {{SMADE-IE}: Sparse Multi-Agent Framework with Evidence-Driven
-               Debate for Zero-Shot Information Extraction},
-  author    = {Huang, Kenfeng and Cai, Yi and Wu, Xin and Deng, Zikun and Yuan, Li},
-  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in
-               Natural Language Processing (EMNLP)},
-  year      = {2026},
-  eprint    = {2606.04691},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CL}
-}</code></pre>
-
-        <figure class="paper__figure">
-          <a href="assets/img/smade-ie.png" target="_blank" rel="noopener">
-            <img src="assets/img/smade-ie.png" width="1700" height="794" loading="lazy"
-                 alt="The SMADE-IE architecture.">
-          </a>
-          <figcaption>
-            <span data-lang="en">An Adaptive Mode Selector routes each input to global or type-centric
-              extraction; conflicting predictions are then settled by Toulmin-structured, evidence-driven
-              debate with Bayesian confidence aggregation.</span>
-            <span data-lang="zh">自适应模式选择器将输入路由至全局抽取或类型中心抽取；
-              对冲突预测再通过 Toulmin 结构化的证据驱动辩论与贝叶斯置信度聚合加以裁决。</span>
-          </figcaption>
-        </figure>
-      </article>
+          <figure class="paper__figure">
+            <a class="plate" href="assets/img/smade-ie.png" target="_blank" rel="noopener">
+              <img src="assets/img/smade-ie.png" width="1700" height="794" loading="lazy"
+                   alt="The SMADE-IE architecture.">
+              <span class="plate__zoom" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.6"/><path d="M15.4 15.4 21 21M10.6 7.8v5.6M7.8 10.6h5.6"/></svg>
+              </span>
+            </a>
+            <figcaption>
+              <span data-lang="en">An Adaptive Mode Selector routes each input to global or type-centric
+                extraction; conflicting predictions are then settled by Toulmin-structured,
+                evidence-driven debate with Bayesian confidence aggregation.</span>
+              <span data-lang="zh">自适应模式选择器将输入路由至全局抽取或类型中心抽取；
+                对冲突预测再通过 Toulmin 结构化的证据驱动辩论与贝叶斯置信度聚合加以裁决。</span>
+            </figcaption>
+          </figure>
+        </li>
+      </ol>
 
       <!--
-        ▸ Add a paper by copying the whole <article class="paper"> block. Give the
-          new <pre> an id matching its button's data-bibtex value
-          (data-bibtex="foo" ↔ id="bib-foo").
+        ▸ Add a paper by copying the whole <li> above. The figure is optional —
+          drop the <figure> block for papers without a teaser.
       -->
     </section>
 
@@ -377,8 +354,6 @@
 <button class="to-top" id="toTop" type="button" aria-label="Back to top" hidden>
   <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.4V5.6"/><path d="m5.8 11.8 6.2-6.2 6.2 6.2"/></svg>
 </button>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="assets/js/main.js"></script>
 </body>

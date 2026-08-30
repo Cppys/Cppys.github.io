@@ -15,23 +15,10 @@
 
   function setTheme(theme, persist) {
     root.dataset.theme = theme;
-    swapEmblems(theme);
     if (persist) {
       try { localStorage.setItem('theme', theme); } catch (e) { /* private mode */ }
     }
   }
-
-  // Institution emblems are flat single-colour PNGs, so each ships as a
-  // "-light" (dark ink) and "-dark" (pale ink) file rather than being recoloured.
-  function swapEmblems(theme) {
-    var want = theme === 'dark' ? '-dark.png' : '-light.png';
-    var other = theme === 'dark' ? '-light.png' : '-dark.png';
-    document.querySelectorAll('.cv__mark').forEach(function (img) {
-      var src = img.getAttribute('src');
-      if (src.indexOf(other) !== -1) img.setAttribute('src', src.replace(other, want));
-    });
-  }
-  swapEmblems(root.dataset.theme);
 
   if (toggle) {
     toggle.addEventListener('click', function () {
@@ -155,46 +142,6 @@
       });
     });
   }
-
-  /* ── Toast ─────────────────────────────────────────────────────────── */
-  var toastEl = document.getElementById('toast');
-  var toastTimer;
-
-  function toast(message) {
-    if (!toastEl) return;
-    toastEl.textContent = message;
-    toastEl.classList.add('is-visible');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { toastEl.classList.remove('is-visible'); }, 2200);
-  }
-
-  /* ── BibTeX: reveal the block, and copy it to the clipboard ────────── */
-  document.querySelectorAll('[data-bibtex]').forEach(function (btn) {
-    var block = document.getElementById('bib-' + btn.dataset.bibtex);
-    if (!block) return;
-
-    btn.setAttribute('aria-expanded', 'false');
-    btn.setAttribute('aria-controls', block.id);
-
-    btn.addEventListener('click', function () {
-      var open = btn.getAttribute('aria-expanded') === 'true';
-      block.hidden = open;
-      btn.setAttribute('aria-expanded', String(!open));
-      if (open) return;                          // collapsing: nothing to copy
-
-      var text = block.textContent;
-      var ok = root.lang === 'zh' ? 'BibTeX 已复制到剪贴板' : 'BibTeX copied to clipboard';
-      var manual = root.lang === 'zh' ? '请手动选中下方文本复制' : 'Select the text below to copy';
-
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text)
-          .then(function () { toast(ok); })
-          .catch(function () { toast(manual); });
-      } else {
-        toast(manual);
-      }
-    });
-  });
 
   /* ── Footer year ───────────────────────────────────────────────────── */
   var thisYear = String(new Date().getFullYear());
