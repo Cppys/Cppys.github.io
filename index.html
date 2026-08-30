@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Kenfeng Huang</title>
+<meta name="description" content="Kenfeng Huang — final-year undergraduate in Software Engineering at South China University of Technology, working on LLM agents, large language models and NLP.">
+<meta name="author" content="Kenfeng Huang">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+
+<link rel="canonical" href="https://Cppys.github.io/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Kenfeng Huang">
+<meta property="og:description" content="Undergraduate researcher at SCUT working on LLM agents, LLMs and NLP.">
+<meta property="og:url" content="https://Cppys.github.io/">
+<meta name="twitter:card" content="summary">
+
+<script>
+  (function () {
+    var d = document.documentElement;
+    try {
+      d.dataset.theme = localStorage.getItem('theme') ||
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      d.lang = localStorage.getItem('lang') ||
+        (/^zh\b/i.test(navigator.language || '') ? 'zh' : 'en');
+    } catch (e) {}
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kenfeng Huang",
+  "url": "https://Cppys.github.io/",
+  "email": "kenfenghuang@gmail.com",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "South China University of Technology" },
+  "knowsAbout": ["LLM Agents", "Large Language Models", "Natural Language Processing", "Information Extraction"],
+  "sameAs": ["https://github.com/Cppys", "https://arxiv.org/abs/2606.04691"]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main" data-lang="en">Skip to content</a>
+<a class="skip-link" href="#main" data-lang="zh">跳到正文</a>
+
+<header class="topbar" id="topbar">
+  <div class="topbar__inner">
+    <a class="topbar__brand" href="#top">Kenfeng&nbsp;Huang</a>
+
+    <nav class="topbar__nav" aria-label="Sections">
+      <a href="#intro"><span data-lang="en">Introduction</span><span data-lang="zh">简介</span></a>
+      <a href="#education"><span data-lang="en">Education</span><span data-lang="zh">学历 / 工作</span></a>
+      <a href="#publications"><span data-lang="en">Publications</span><span data-lang="zh">论文</span></a>
+      <a href="#news"><span data-lang="en">News</span><span data-lang="zh">近况</span></a>
+      <a href="#contact"><span data-lang="en">Contact</span><span data-lang="zh">联系</span></a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button class="pill-btn lang-toggle" id="langToggle" type="button"
+              aria-label="Switch language / 切换语言" title="中文 / English">
+        <span data-lang="en">中文</span><span data-lang="zh">EN</span>
+      </button>
+      <button class="pill-btn theme-toggle" id="themeToggle" type="button"
+              aria-label="Switch colour theme" title="Light / dark">
+        <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.4v2.6M12 19v2.6M4.4 12H1.8M22.2 12h-2.6M6.1 6.1 4.3 4.3M19.7 19.7l-1.8-1.8M17.9 6.1l1.8-1.8M4.3 19.7l1.8-1.8"/>
+        </svg>
+        <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.5 14.4A8.6 8.6 0 0 1 9.6 3.5a8.6 8.6 0 1 0 10.9 10.9Z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="page" id="top">
+
+  <!-- ═══ Sidebar ═══ -->
+  <aside class="sidebar">
+    <div class="sidebar__sticky">
+      <img class="avatar" src="assets/img/avatar.jpg" width="640" height="640" alt="Kenfeng Huang">
+
+      <!-- TODO: add your Chinese name to the zh span below. -->
+      <h1 class="profile__name">
+        <span data-lang="en">Kenfeng Huang</span><span data-lang="zh">Kenfeng Huang</span>
+      </h1>
+      <p class="profile__role">
+        <span data-lang="en">Undergraduate, Software Engineering<br>South China University of Technology</span>
+        <span data-lang="zh">华南理工大学 软件学院<br>软件工程 · 本科在读</span>
+      </p>
+      <p class="profile__where">
+        <span data-lang="en">Guangzhou, Guangdong, China</span>
+        <span data-lang="zh">中国 广东 广州</span>
+      </p>
+
+      <nav class="social" aria-label="Links">
+        <a href="mailto:kenfenghuang@gmail.com" title="kenfenghuang@gmail.com">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.6" y="4.8" width="18.8" height="14.4" rx="2.4"/><path d="m3.4 6.6 8.6 6.2 8.6-6.2"/>
+          </svg><span data-lang="en">Email</span><span data-lang="zh">邮箱</span>
+        </a>
+        <a href="https://github.com/Cppys" title="GitHub">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9.2 20.6c-4.4 1.3-4.4-2.3-6.2-2.7m12.4 5.1v-3.6a3.1 3.1 0 0 0-.9-2.4c2.9-.3 6-1.4 6-6.4a5 5 0 0 0-1.4-3.5 4.6 4.6 0 0 0-.1-3.5s-1.1-.3-3.6 1.4a12.4 12.4 0 0 0-6.4 0C6.5 3.3 5.4 3.6 5.4 3.6a4.6 4.6 0 0 0-.1 3.5A5 5 0 0 0 3.9 10.6c0 5 3.1 6.1 6 6.4a3.1 3.1 0 0 0-.9 2.4V23"/>
+          </svg><span>GitHub</span>
+        </a>
+        <!-- TODO: replace YOUR_ID once you have a Scholar profile. -->
+        <a href="https://scholar.google.com/citations?user=YOUR_ID" title="Google Scholar">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3.2 1.8 8.9 12 14.6l10.2-5.7L12 3.2Z"/><path d="M5.6 11.4v4.3c0 1.9 2.9 3.4 6.4 3.4s6.4-1.5 6.4-3.4v-4.3"/>
+          </svg><span>Scholar</span>
+        </a>
+        <a href="https://arxiv.org/abs/2606.04691" title="arXiv">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 4.5h9.5L20 10v9.5a1.6 1.6 0 0 1-1.6 1.6H5a1.6 1.6 0 0 1-1.6-1.6V6.1A1.6 1.6 0 0 1 5 4.5Z"/>
+            <path d="M14 4.5V10h5.6"/><path d="M8.2 13.4h6.2M8.2 16.6h4.2"/>
+          </svg><span>arXiv</span>
+        </a>
+        <!-- Add assets/files/cv.pdf to activate this link. -->
+        <a href="assets/files/cv.pdf" title="Curriculum vitae">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3.4v12.2"/><path d="m7.4 11.2 4.6 4.6 4.6-4.6"/><path d="M4.2 19.8h15.6"/>
+          </svg><span>CV</span>
+        </a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- ═══ Main ═══ -->
+  <main class="content" id="main">
+
+    <!-- ── Introduction ── -->
+    <section id="intro" class="section reveal">
+      <h2 class="section__title"><span class="section__emoji" aria-hidden="true">👋</span>
+        <span data-lang="en">Introduction</span><span data-lang="zh">简介</span>
+      </h2>
+
+      <div data-lang="en">
+        <p>
+          I am a final-year undergraduate in the
+          <a href="https://www2.scut.edu.cn/sse/" target="_blank" rel="noopener">School of Software Engineering</a>,
+          South China University of Technology, advised by Prof.&nbsp;Yi&nbsp;Cai.
+        </p>
+        <p>
+          I work on <strong>LLM agents</strong> and <strong>natural language processing</strong>. What I care
+          about is making a language model <em>reliable</em> rather than merely fluent: grounding its
+          intermediate steps in evidence, and keeping the cost of coordination proportionate to how hard the
+          problem actually is.
+        </p>
+        <ul class="topics">
+          <li><b>LLM agents</b> — multi-agent coordination, debate and self-verification, planning and tool use</li>
+          <li><b>Large language models</b> — reasoning under uncertainty, calibration, inference-time methods</li>
+          <li><b>NLP</b> — information extraction, zero-shot and low-resource transfer, robust evaluation</li>
+        </ul>
+        <p class="muted">
+          I am looking for <strong>Ph.D. / M.Phil. positions</strong> in NLP and agentic systems.
+          Feel free to get in touch.
+        </p>
+      </div>
+
+      <div data-lang="zh">
+        <p>
+          我是<a href="https://www2.scut.edu.cn/sse/" target="_blank" rel="noopener">华南理工大学软件学院</a>
+          软件工程专业大四本科生（2023 级），导师为蔡毅（Yi&nbsp;Cai）教授。
+        </p>
+        <p>
+          我的研究方向是 <strong>大模型智能体</strong> 与 <strong>自然语言处理</strong>。我关心的是如何让语言模型
+          <em>可靠</em>而不只是流畅：让中间推理有证据支撑，并让协作开销与问题本身的难度相匹配。
+        </p>
+        <ul class="topics">
+          <li><b>大模型智能体</b> —— 多智能体协作、辩论与自我校验、规划与工具调用</li>
+          <li><b>大语言模型</b> —— 不确定性下的推理、置信度校准、推理期方法</li>
+          <li><b>自然语言处理</b> —— 信息抽取、零样本与低资源迁移、稳健评测</li>
+        </ul>
+        <p class="muted">
+          目前在寻找 NLP 与智能体方向的 <strong>博士 / 研究型硕士</strong> 机会，欢迎联系。
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Education & experience ── -->
+    <section id="education" class="section reveal">
+      <h2 class="section__title"><span class="section__emoji" aria-hidden="true">🎓</span>
+        <span data-lang="en">Education &amp; Experience</span><span data-lang="zh">学历 / 工作</span>
+      </h2>
+
+      <ul class="cv">
+        <li>
+          <span class="cv__date">2023.09 – 2027.06</span>
+          <span class="cv__main">
+            <img class="cv__mark" src="assets/img/scut-mark-light.png" alt="" width="128" height="128">
+            <span>
+              <b data-lang="en">South China University of Technology</b><b data-lang="zh">华南理工大学</b>
+              <span class="cv__dept" data-lang="en">School of Software Engineering</span>
+              <span class="cv__dept" data-lang="zh">软件学院 · 软件工程</span>
+            </span>
+          </span>
+          <span class="cv__side">
+            <span data-lang="en">Guangzhou · B.Eng. (expected)</span>
+            <span data-lang="zh">广东广州 · 本科（预计）</span>
+          </span>
+        </li>
+      </ul>
+
+      <!--
+        Add a row by copying the <li> above. For another institution, drop a
+        128×128 transparent emblem into assets/img/ and point cv__mark at it —
+        main.js swaps a *-light.png for *-dark.png automatically in dark mode.
+      -->
+    </section>
+
+    <!-- ── Publications ── -->
+    <section id="publications" class="section reveal">
+      <h2 class="section__title"><span class="section__emoji" aria-hidden="true">📝</span>
+        <span data-lang="en">Publications</span><span data-lang="zh">论文</span>
+      </h2>
+
+      <article class="paper">
+        <div class="paper__head">
+          <span class="paper__venue">EMNLP 2026</span>
+          <div>
+            <h3 class="paper__title">
+              <a href="https://arxiv.org/abs/2606.04691" target="_blank" rel="noopener">
+                SMADE-IE: Sparse Multi-Agent Framework with Evidence-Driven Debate for
+                Zero-Shot Information Extraction
+              </a>
+            </h3>
+            <p class="paper__authors">
+              <b class="me">Kenfeng Huang</b>, Yi Cai, Xin Wu, Zikun Deng, Li Yuan
+            </p>
+            <p class="paper__meta">
+              <span data-lang="en">Conference on Empirical Methods in Natural Language Processing,
+                Main Conference, 2026</span>
+              <span data-lang="zh">EMNLP 2026 主会</span>
+            </p>
+
+            <p class="paper__links">
+              <a href="https://arxiv.org/abs/2606.04691" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://arxiv.org/pdf/2606.04691" target="_blank" rel="noopener">PDF</a>
+              <!-- Point this at the repo once the code is public. -->
+              <a href="https://github.com/Cppys" target="_blank" rel="noopener">Code</a>
+              <button type="button" data-bibtex="smade-ie">BibTeX</button>
+            </p>
+          </div>
+        </div>
+
+        <pre class="bibtex" id="bib-smade-ie" hidden><code>@inproceedings{huang2026smadeie,
+  title     = {{SMADE-IE}: Sparse Multi-Agent Framework with Evidence-Driven
+               Debate for Zero-Shot Information Extraction},
+  author    = {Huang, Kenfeng and Cai, Yi and Wu, Xin and Deng, Zikun and Yuan, Li},
+  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in
+               Natural Language Processing (EMNLP)},
+  year      = {2026},
+  eprint    = {2606.04691},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}</code></pre>
+
+        <figure class="paper__figure">
+          <a href="assets/img/smade-ie.png" target="_blank" rel="noopener">
+            <img src="assets/img/smade-ie.png" width="1700" height="794" loading="lazy"
+                 alt="The SMADE-IE architecture.">
+          </a>
+          <figcaption>
+            <span data-lang="en">An Adaptive Mode Selector routes each input to global or type-centric
+              extraction; conflicting predictions are then settled by Toulmin-structured, evidence-driven
+              debate with Bayesian confidence aggregation.</span>
+            <span data-lang="zh">自适应模式选择器将输入路由至全局抽取或类型中心抽取；
+              对冲突预测再通过 Toulmin 结构化的证据驱动辩论与贝叶斯置信度聚合加以裁决。</span>
+          </figcaption>
+        </figure>
+      </article>
+
+      <!--
+        ▸ Add a paper by copying the whole <article class="paper"> block. Give the
+          new <pre> an id matching its button's data-bibtex value
+          (data-bibtex="foo" ↔ id="bib-foo").
+      -->
+    </section>
+
+    <!-- ── News ── -->
+    <section id="news" class="section reveal">
+      <h2 class="section__title"><span class="section__emoji" aria-hidden="true">📌</span>
+        <span data-lang="en">News</span><span data-lang="zh">近况</span>
+      </h2>
+
+      <ul class="news">
+        <li>
+          <span class="news__date">2026.08</span>
+          <span data-lang="en"><em>SMADE-IE</em> is accepted to the EMNLP 2026 Main Conference.</span>
+          <span data-lang="zh"><em>SMADE-IE</em> 被 EMNLP 2026 主会接收。</span>
+        </li>
+        <li>
+          <span class="news__date">2026.06</span>
+          <span data-lang="en">Preprint on arXiv:
+            <a href="https://arxiv.org/abs/2606.04691" target="_blank" rel="noopener">2606.04691</a>.</span>
+          <span data-lang="zh">预印本上线 arXiv：
+            <a href="https://arxiv.org/abs/2606.04691" target="_blank" rel="noopener">2606.04691</a>。</span>
+        </li>
+        <li>
+          <span class="news__date">2023.09</span>
+          <span data-lang="en">Started my B.Eng. at South China University of Technology.</span>
+          <span data-lang="zh">进入华南理工大学软件学院就读。</span>
+        </li>
+      </ul>
+    </section>
+
+    <!--
+      ═══════════════════════════════════════════════════════════════════
+      Ready-made extra sections — delete the comment markers to enable,
+      and add a matching link to .topbar__nav.
+      ═══════════════════════════════════════════════════════════════════
+
+    <section id="honors" class="section reveal">
+      <h2 class="section__title"><span class="section__emoji" aria-hidden="true">🏆</span>
+        <span data-lang="en">Honors &amp; Awards</span><span data-lang="zh">荣誉奖项</span>
+      </h2>
+      <ul class="news">
+        <li>
+          <span class="news__date">2025</span>
+          <span data-lang="en">National Scholarship.</span>
+          <span data-lang="zh">国家奖学金。</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="service" class="section reveal">
+      <h2 class="section__title"><span class="section__emoji" aria-hidden="true">🎤</span>
+        <span data-lang="en">Academic Service</span><span data-lang="zh">学术服务</span>
+      </h2>
+      <ul class="news">
+        <li>
+          <span class="news__date">2026</span>
+          <span data-lang="en">Reviewer, ACL Rolling Review.</span>
+          <span data-lang="zh">ACL Rolling Review 审稿人。</span>
+        </li>
+      </ul>
+    </section>
+    -->
+
+    <!-- ── Contact ── -->
+    <section id="contact" class="section reveal">
+      <h2 class="section__title"><span class="section__emoji" aria-hidden="true">📮</span>
+        <span data-lang="en">Contact</span><span data-lang="zh">联系</span>
+      </h2>
+
+      <ul class="contact">
+        <li>
+          <span class="contact__key" data-lang="en">Personal</span>
+          <span class="contact__key" data-lang="zh">个人</span>
+          <a href="mailto:kenfenghuang@gmail.com">kenfenghuang@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact__key" data-lang="en">University</span>
+          <span class="contact__key" data-lang="zh">校内</span>
+          <a href="mailto:202330370891@mail.scut.edu.cn">202330370891@mail.scut.edu.cn</a>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; <span class="year">2026</span> Kenfeng Huang</p>
+    </footer>
+
+  </main>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top" hidden>
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.4V5.6"/><path d="m5.8 11.8 6.2-6.2 6.2 6.2"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

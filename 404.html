@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Kenfeng Huang</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>
+  (function () {
+    var d = document.documentElement;
+    try {
+      d.dataset.theme = localStorage.getItem('theme') ||
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      d.lang = localStorage.getItem('lang') ||
+        (/^zh\b/i.test(navigator.language || '') ? 'zh' : 'en');
+    } catch (e) {}
+  })();
+</script>
+<style>
+  .oops { min-height: 100vh; display: grid; place-content: center; text-align: center;
+          padding: 2rem; gap: .4rem; }
+  .oops h1 { font-size: clamp(3.5rem, 14vw, 6rem); margin: 0; letter-spacing: -.04em;
+             color: var(--accent); line-height: 1; }
+  .oops p { margin: .3rem 0 0; }
+</style>
+</head>
+<body>
+  <main class="oops">
+    <h1>404</h1>
+    <p data-lang="en">This page does not exist — or does not exist yet.</p>
+    <p data-lang="zh">页面不存在，或者还没写出来。</p>
+    <p>
+      <a href="/" data-lang="en">← Back to the homepage</a>
+      <a href="/" data-lang="zh">← 返回主页</a>
+    </p>
+  </main>
+</body>
+</html>
