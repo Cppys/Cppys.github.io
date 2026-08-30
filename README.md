@@ -23,7 +23,6 @@ assets/
 
 | What | Where | Current value |
 |---|---|---|
-| **Google Scholar** | `index.html` sidebar | `?user=YOUR_ID` — the link is dead until you fill this in |
 | **CV** | `assets/files/cv.pdf` | not present — the sidebar CV link 404s until you add it |
 | **Advisor** | `index.html` Introduction | says you are advised by Prof. Yi Cai — *inferred from the paper's author list; correct it if wrong* |
 | **Chinese name** | `index.html` `.profile__name`, `main.js` `META.zh.title` | left as `Kenfeng Huang` |
